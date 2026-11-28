@@ -37,7 +37,9 @@ corresponds to a linear amplitude of `0.89³ ≈ 0.704969`.
   if the Cirrus Logic firmware is missing).
 - WirePlumber 0.5 or later as the PipeWire session manager (default on
   current Fedora, Aurora, Ubuntu, and Arch Linux).
-- Tested on Aurora 44 (based on Fedora 44 Kinoite), KDE Plasma, Wayland.
+- Originally tested on Aurora 44 with KDE Plasma on Wayland. On 28 November
+  2026, Aurora 45 still exposed the same speaker sink and had the same gain
+  rule installed (WirePlumber 0.5.19, PipeWire 1.6.11).
 
 ## 3. Identify the Speaker Sink Name
 

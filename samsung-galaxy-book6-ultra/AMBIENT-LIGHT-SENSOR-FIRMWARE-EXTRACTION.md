@@ -1,7 +1,9 @@
 # Ambient Light Sensor Firmware on Samsung Galaxy Book6 Ultra
 
 This procedure installs Samsung's Panther Lake Integrated Sensor Hub (ISH)
-firmware so Linux can detect the ambient light sensor.
+firmware so Linux can detect the ambient light sensor. After the upgrade to
+Aurora 45, kernel 7.3.4 loaded the previously installed OEM file and KDE
+reported automatic brightness enabled. [System status](./STATUS.md#ambient-light-sensor)
 
 ## Scope
 
@@ -206,7 +208,7 @@ sudo journalctl -k -b | grep -iE 'ISH loader|switch.?root'
 Check the ambient light sensor:
 
 ```bash
-find /sys/bus/iio/devices -maxdepth 2 -type f -name name -print -exec cat {} \;
+cat /sys/bus/iio/devices/iio:device*/name
 monitor-sensor
 ```
 
